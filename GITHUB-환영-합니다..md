@@ -6,7 +6,7 @@
 2. github 2FA 인증 적용
  - 를 참고해서 적용하세요.
 3. 로컬 git에 email / name global configure 
- - 를 참고해서 적용하세요.
+ - https://github.com/playauto/open_test_repo/wiki/%EB%A1%9C%EC%BB%AC-GIT-Global-Configure 를 참고해서 적용하세요.
 
 감사합니다.
 매튜 드림.
