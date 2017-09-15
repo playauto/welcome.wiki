@@ -8,9 +8,9 @@
 1. [[로컬 Git 이메일주소 설정]] 을 진행합니다.
 
 ## Github Tips 
-- 커밋 메세지로 이슈 닫기 : http://minsone.github.io/git/github-commits-closing-issues-via-commit-messages
-- 커밋 메세지에 추가 기능 : https://blog.outsider.ne.kr/921
-- 관련 좋은글 모음 : http://minsone.github.io/categories
+- [커밋 메세지로 이슈 닫기](http://minsone.github.io/git/github-commits-closing-issues-via-commit-messages)
+- [커밋 메세지에 추가 기능](https://blog.outsider.ne.kr/921)
+- [관련 좋은글 모음](http://minsone.github.io/categories)
 
 > 플레이오토 개발팀은 깃헙을 적극적으로 사용하고 있습니다. 개발자끼리의 이슈관리 부터, 문서공유(위키)는 물론 커밋내용에 대한 코드리뷰도 깃헙을 이용하고 있습니다. 적극적으로 활용하시기를 부탁드립니다.
 
