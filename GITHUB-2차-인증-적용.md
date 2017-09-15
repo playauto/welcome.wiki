@@ -1,6 +1,5 @@
-# Gibhub 2 Factor Authentication (2FA) 적용
 
-## 개요
+## Gibhub 2 Factor Authentication (2FA) 개요
 > github 계정의 보안 강화를 위해 2차 인증 장치를 적용한다.
 
 ### 장점
