@@ -1,4 +1,4 @@
-> **주의** 로컬 PC에 깃헙 설치후 깃헙에 사용하는 이메일 계정이 제대로 셋팅이 제대로 안되면, 깃헙 커밋시 다른 사람으로 보이는 문제가 있습니다.
+> **주의** 로컬 PC에 깃헙 설치후 깃헙에 사용하는 이메일 계정이 정상적으로 셋팅 되지 않으면, 깃헙 커밋시 알 수 없는 사람으로 보이는 문제가 있습니다.
 
 - [이유](http://minsone.github.io/git/why-are-my-commits-linked-to-the-wrong-user)
 - [해결방법](https://git-scm.com/book/ko/v1/%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0-Git-%EC%B5%9C%EC%B4%88-%EC%84%A4%EC%A0%95)
