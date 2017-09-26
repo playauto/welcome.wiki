@@ -6,6 +6,7 @@
 1. github 프로필에 얼굴 사진 등록 (개발자 사이에 구분을 위해서 사진 꼭 넣어주세요.)
 1. [[Github 2FA 인증 적용]] 을 진행합니다.
 1. [[로컬 Git 이메일주소 설정]] 을 진행합니다.
+1. 깃헙 ID가 마음에 들지 않는 다면 [[짧은 깃헙 ID사용]] 을 참고하세요.
 
 ## Github Tips 
 - [커밋 메세지로 이슈 닫기](http://minsone.github.io/git/github-commits-closing-issues-via-commit-messages)
